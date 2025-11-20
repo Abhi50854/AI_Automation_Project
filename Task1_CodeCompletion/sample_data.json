@@ -1,0 +1,5 @@
+[
+{"id": 1, "priority": "high", "score": 90},
+{"id": 2, "priority": "low", "score": 30},
+{"id": 3, "priority": "medium", "score": null}
+]

@@ -1,0 +1,32 @@
+# Selenium IDE .side file (short & simple JSON placeholder)
+{
+"version": "3.17.1",
+"name": "Login Test",
+"tests": [
+{
+"id": "test-valid",
+"name": "Valid Login",
+"commands": [
+{"command": "open", "target": "https://example.com/login"},
+{"command": "type", "target": "id=username", "value": "testuser"},
+{"command": "type", "target": "id=password", "value": "correctpassword"},
+{"command": "click", "target": "id=login-button"},
+{"command": "assertText", "target": "css=.welcome", "value": "Welcome"}
+]
+},
+{
+"id": "test-invalid",
+"name": "Invalid Login",
+"commands": [
+{"command": "open", "target": "https://example.com/login"},
+{"command": "type", "target": "id=username", "value": "wronguser"},
+{"command": "type", "target": "id=password", "value": "badpass"},
+{"command": "click", "target": "id=login-button"},
+{"command": "assertText", "target": "css=.error", "value": "Invalid credentials"}
+]
+}
+],
+"suites": [
+{"id": "suite1", "name": "Login Suite", "tests": ["test-valid", "test-invalid"]}
+]
+}
